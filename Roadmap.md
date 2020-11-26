@@ -1,0 +1,2 @@
+- Add extra image information (dimensions, size)
+- Create a live server, watching changes to specified dir
