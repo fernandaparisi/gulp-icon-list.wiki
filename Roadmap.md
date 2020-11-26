@@ -1,2 +1,3 @@
 - Add extra image information (dimensions, size)
 - Create a live server, watching changes to specified dir
+- Copy icon name by clicking on it
